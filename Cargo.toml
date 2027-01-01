@@ -1,0 +1,19 @@
+[package]
+name = "tt-screen-player"
+version = "0.1.0"
+edition = "2024"
+description = "Windows video player and hardware overlay for the Thermaltake 6-inch USB LCD"
+repository = "https://github.com/PanVivi/TT-Screen-Player"
+publish = false
+
+[dependencies]
+hidapi = "2.6.7"
+eframe = {version="0.31", default-features=false, features=["glow","default_fonts"]}
+rfd="0.15"
+jpeg-encoder={version="0.6",features=["simd"]}
+ab_glyph="0.2"
+tray-icon="0.19"
+raw-window-handle="0.6"
+serde={version="1",features=["derive"]}
+serde_json="1"
+libloading = "0.8.9"

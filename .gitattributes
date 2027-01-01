@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.bin binary
+*.jpg binary
+third_party/** -text -whitespace

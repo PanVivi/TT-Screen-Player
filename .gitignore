@@ -1,0 +1,17 @@
+/target/
+/LHM/
+/src/SensorBridge.cs
+/*.exe
+/*.pdb
+/*.dll
+/*.log
+/*.txt
+/*.jpg
+/*.mp4
+/*.tmp
+/*.zip
+/library*.json
+/stop
+/.vs/
+/.vscode/
+.env
